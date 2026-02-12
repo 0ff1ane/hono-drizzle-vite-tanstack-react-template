@@ -149,6 +149,8 @@ bun run test:server
 
 ### Run frontend tests
 
+Uses **happy-dom** for frontend tests
+Check out `frontend/tests/router-utils.tsx` to see how test component is wrapped in providers and router
 **Frontend (from root directory):**
 ```bash
 bun run test:frontend
@@ -167,7 +169,7 @@ bun run build
 bun run start
 ```
 
-## 📋 Available Scripts
+## Available Scripts
 
 ### Root Level
 - `bun run dev` - Start development server with watch mode
@@ -175,6 +177,8 @@ bun run start
 - `bun run start` - Start production server
 - `bun run db:gen:migration` - Generate database migrations
 - `bun run db:migrate` - Run database migrations
+- `bun run test:server` - Run server tests
+- `bun run test:frontend` - Run frontend tests with happy-dom
 
 ## Configuration
 
